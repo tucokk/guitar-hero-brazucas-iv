@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/img/disc.webp" alt="DVD do Guitar Hero Brazucas IV" width="160">
+<img src="assets/img/disc-readme.png" alt="DVD do Guitar Hero Brazucas IV" width="200">
 
 # Guitar Hero Brazucas IV
 
