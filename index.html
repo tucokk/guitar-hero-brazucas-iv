@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guitar Hero Brazucas IV</title>
+  <meta name="claude:search" content="Página de lançamento do Guitar Hero Brazucas IV, uma modificação brasileira de Guitar Hero III para PlayStation 2 e PC. Fundo escuro cinematográfico com a capa do jogo em destaque, faixa de artistas rolando, destaques em grade, setlist pesquisável e área de download com termos de uso. Cores verde, amarelo e azul do Brasil.">
+  <meta name="description" content="Guitar Hero Brazucas IV: a modificação brasileira de Guitar Hero III para PS2 e PC. 35 músicas nacionais, grátis.">
+  <meta name="theme-color" content="#07100b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Guitar Hero Brazucas IV">
+  <meta property="og:description" content="A lenda dos anos 2000 está de volta. 35 músicas brasileiras para Guitar Hero III no PS2 e no PC.">
+  <meta property="og:image" content="assets/img/cover-full.jpg">
+
+  <link rel="icon" href="assets/img/disc.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="logo" href="#home">Brazucas <b>IV</b></a>
+    <nav class="topbar__nav" aria-label="Seções">
+      <a href="#game">O jogo</a>
+      <a href="#setlist">Setlist</a>
+      <a href="#history">História</a>
+    </nav>
+    <a class="btn btn--small" href="#download">Baixar grátis</a>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero__bg" aria-hidden="true"><img src="assets/img/main-menu.webp" alt=""></div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <span class="badge"><i></i>Disponível agora · 100% grátis</span>
+          <h1 class="hero__title">Guitar Hero<br><span>Brazucas IV</span></h1>
+          <p class="hero__lead">A lenda dos anos 2000 está de volta. 35 músicas brasileiras, visual refeito do zero e o mesmo Guitar Hero III que você lembra. Agora com a nossa cara.</p>
+          <div class="hero__cta">
+            <a class="btn" href="#download">Baixar agora</a>
+            <a class="btn btn--ghost" href="#setlist">Ver setlist</a>
+          </div>
+          <ul class="platforms">
+            <li>PlayStation 2</li>
+            <li>PC · Clone Hero</li>
+          </ul>
+        </div>
+
+        <div class="hero__box">
+          <div class="hero__glow" aria-hidden="true"></div>
+          <img class="disc" src="assets/img/disc.webp" alt="" width="800" height="796">
+          <img class="hero__cover" src="assets/img/cover-front.webp" alt="Capa do Guitar Hero Brazucas IV" width="842" height="1074">
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+    </section>
+
+    <section id="game" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Dez anos depois, a volta</h2>
+          <p>Uma sequência espiritual da trilogia original, feita em homenagem a Thiago “Sub Zero” e Dennys Wilker “Dark Shadow”.</p>
+        </div>
+
+        <div class="bento">
+          <figure class="card card--media">
+            <img src="assets/img/main-menu.webp" alt="Menu principal do Guitar Hero Brazucas IV" loading="lazy">
+            <figcaption>
+              <h3>Visual refeito do zero</h3>
+              <p>Menus, capa e artes redesenhados com as cores do Brasil.</p>
+            </figcaption>
+          </figure>
+          <div class="card card--stat card--yellow"><b>35</b><span>músicas nacionais, do samba ao metal</span></div>
+          <div class="card card--stat"><b>7</b><span>blocos de carreira, mais bônus</span></div>
+          <div class="card card--text">
+            <h3>Feito para o PS2</h3>
+            <p>Roda sobre o Guitar Hero III original, no console ou no emulador.</p>
+          </div>
+          <div class="card card--text card--blue">
+            <h3>E também no PC</h3>
+            <p>Pacote completo de músicas para jogar no Clone Hero.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="setlist" class="section section--alt">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <h2>Setlist</h2>
+            <p>De Cartola a Angra, passando por Legião Urbana, Fresno e Charlie Brown Jr.</p>
+          </div>
+          <label class="search">
+            <span class="visually-hidden">Buscar música ou artista</span>
+            <input id="setlist-search" type="search" placeholder="Buscar música ou artista" autocomplete="off">
+          </label>
+        </div>
+        <div class="tiers" id="setlist-tiers"></div>
+        <p class="empty" id="setlist-empty" hidden>Nenhuma música encontrada.</p>
+      </div>
+    </section>
+
+    <section id="history" class="section">
+      <div class="container history">
+        <figure class="history__cover">
+          <img src="assets/img/cover-brazucas-1.jpg" alt="Capa do primeiro Guitar Hero Brazucas" loading="lazy" width="400" height="500">
+          <figcaption>O primeiro Guitar Hero Brazucas</figcaption>
+        </figure>
+        <div>
+          <div class="section__head">
+            <h2>De onde viemos</h2>
+            <p>Guitar Hero Brazucas apresentou o Brasil aos mods de jogos antes de Skyrim, Minecraft e Bomba Patch tornarem isso popular.</p>
+          </div>
+          <ol class="timeline" id="timeline"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section download">
+      <div class="container">
+        <div class="download__head">
+          <div class="download__art">
+            <img class="download__back" src="assets/img/cover-back.webp" alt="Verso da capa do Guitar Hero Brazucas IV" loading="lazy" width="759" height="1074">
+            <img class="disc" src="assets/img/disc.webp" alt="DVD do Guitar Hero Brazucas IV" loading="lazy" width="800" height="796">
+            <img class="download__front" src="assets/img/cover-front.webp" alt="Capa do Guitar Hero Brazucas IV" loading="lazy" width="842" height="1074">
+          </div>
+          <div>
+            <h2>Bora tocar?</h2>
+            <p>Gratuito, sempre. Escolha sua plataforma.</p>
+          </div>
+        </div>
+
+        <div class="download__grid">
+          <article class="download-card">
+            <span class="download-card__tag">.ZIP · 2,1 GB</span>
+            <h3>PlayStation 2</h3>
+            <p>Jogo completo para console desbloqueado ou emulador.</p>
+            <a class="btn" href="https://drive.google.com/file/d/1F8xMBE2cejNO_yiDm_kFwi-KM_zPr5_a/view" target="_blank" rel="noopener">Baixar para PS2</a>
+          </article>
+          <article class="download-card">
+            <span class="download-card__tag">.ZIP · 436 MB</span>
+            <h3>PC · Clone Hero</h3>
+            <p>Pacote de músicas para jogar no Clone Hero.</p>
+            <a class="btn" href="https://drive.google.com/file/d/19jWsFY48XS9jXvU30gl6MWatRluiz7xl/view" target="_blank" rel="noopener">Baixar para PC</a>
+          </article>
+          <article class="download-card">
+            <span class="download-card__tag">DRIVE</span>
+            <h3>Mídia física</h3>
+            <p>Artes e instruções para gravar e montar o jogo em DVD.</p>
+            <a class="btn btn--ghost" href="https://drive.google.com/drive/folders/1oSNQOXAxGvsDbza-T4WIjHZ-2qbwd7pk?usp=sharing" target="_blank" rel="noopener">Abrir pasta no Drive</a>
+          </article>
+        </div>
+
+        <section class="terms" aria-labelledby="terms-title">
+          <div class="terms__head">
+            <h3 id="terms-title">Termos de uso</h3>
+            <p>Guitar Hero Brazucas IV é uma modificação feita por fãs, sem ligação com os detentores dos direitos da obra original. É uma homenagem à trilogia Guitar Hero Brazucas, criada por Thiago “Sub Zero” e Dennys Wilker “Dark Shadow”.</p>
+          </div>
+
+          <div class="terms__grid">
+            <div class="terms__col terms__col--allowed">
+              <h4>Pode</h4>
+              <ul>
+                <li>Baixar e jogar de graça, no console ou no emulador.</li>
+                <li>Vender em <strong>mídia física</strong>, usando as <a href="https://drive.google.com/drive/folders/1oSNQOXAxGvsDbza-T4WIjHZ-2qbwd7pk?usp=sharing" target="_blank" rel="noopener">artes originais</a> sem nenhuma alteração.</li>
+              </ul>
+            </div>
+            <div class="terms__col terms__col--denied">
+              <h4>Não pode</h4>
+              <ul>
+                <li>Vender a .ISO ou o pacote para PC. A versão digital é sempre gratuita.</li>
+                <li>Abrir ou extrair o arquivo .ISO.</li>
+                <li>Criar outras modificações a partir da base do Guitar Hero Brazucas IV.</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="terms__report">Viu alguém vendendo a versão digital? Avise a gente no <a href="https://twitter.com/ghbrazucas" target="_blank" rel="noopener">@ghbrazucas</a>.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <a class="logo" href="#home">Brazucas <b>IV</b></a>
+      <span>Harpy Project, 2021 · Projeto de fã, sem fins lucrativos</span>
+      <a href="https://twitter.com/ghbrazucas" target="_blank" rel="noopener">@ghbrazucas</a>
+    </div>
+  </footer>
+
+</body>
+</html>
