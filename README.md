@@ -61,7 +61,7 @@ O jogo é distribuído pelas [releases deste repositório](https://github.com/tu
 
 | Versão | Release | Tamanho |
 |---|---|---|
-| PlayStation 2 | [v0.0.1 (Playstation 2 Edition)](https://github.com/tucokk/guitar-hero-brazucas-iv/releases/tag/v0.0.1-ps2) | 2,1 GB |
+| PlayStation 2 | [v0.0.1 (PlayStation 2 Edition)](https://github.com/tucokk/guitar-hero-brazucas-iv/releases/tag/v0.0.1-ps2) | 2,1 GB |
 | PC · Clone Hero | [v0.0.1 (Clone Hero Package)](https://github.com/tucokk/guitar-hero-brazucas-iv/releases/tag/v0.0.1-clone-hero) | 436 MB |
 
 > [!NOTE]
