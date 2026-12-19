@@ -7,12 +7,12 @@
 **A sequência espiritual da trilogia que apresentou o Brasil aos mods de jogos.**<br>
 35 músicas brasileiras sobre o Guitar Hero III: Legends of Rock, para PlayStation 2 e PC.
 
-[![PlayStation 2](https://img.shields.io/badge/PlayStation_2-.ISO-003791?style=for-the-badge&logo=playstation&logoColor=white)](https://drive.google.com/file/d/1F8xMBE2cejNO_yiDm_kFwi-KM_zPr5_a/view)
-[![Clone Hero](https://img.shields.io/badge/Clone_Hero-PC-ffd21f?style=for-the-badge)](https://drive.google.com/file/d/19jWsFY48XS9jXvU30gl6MWatRluiz7xl/view)
+[![PlayStation 2](https://img.shields.io/badge/PlayStation_2-.ISO-003791?style=for-the-badge&logo=playstation&logoColor=white)](https://github.com/tucokk/guitar-hero-brazucas-iv/releases/tag/v0.0.1-ps2)
+[![Clone Hero](https://img.shields.io/badge/Clone_Hero-PC-ffd21f?style=for-the-badge)](https://github.com/tucokk/guitar-hero-brazucas-iv/releases/tag/v0.0.1-clone-hero)
 [![Grátis](https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-16a34a?style=for-the-badge)](#termos-de-uso)
 
 [**Site oficial**](https://tucokk.github.io/guitar-hero-brazucas-iv/) ·
-[**Download**](#download) ·
+[**Releases**](https://github.com/tucokk/guitar-hero-brazucas-iv/releases) ·
 [**Setlist**](#setlist) ·
 [**Termos de uso**](#termos-de-uso) ·
 [**@ghbrazucas**](https://twitter.com/ghbrazucas)
@@ -49,23 +49,29 @@ Mais de dez anos depois, durante a pandemia, nasceu o **Guitar Hero Brazucas IV*
 
 ## Download
 
-| Versão | Arquivo | Tamanho | Link |
-|---|---|---|---|
-| PlayStation 2 | `GH3_GHB4-v1.zip` | 2,1 GB | [Baixar](https://drive.google.com/file/d/1F8xMBE2cejNO_yiDm_kFwi-KM_zPr5_a/view) |
-| PC · Clone Hero | `CH_GHB4 -v1.zip` | 436 MB | [Baixar](https://drive.google.com/file/d/19jWsFY48XS9jXvU30gl6MWatRluiz7xl/view) |
-| Mídia física | Artes e instruções | — | [Abrir pasta](https://drive.google.com/drive/folders/1oSNQOXAxGvsDbza-T4WIjHZ-2qbwd7pk?usp=sharing) |
+O jogo é distribuído pelas [releases deste repositório](https://github.com/tucokk/guitar-hero-brazucas-iv/releases). Cada versão tem sua própria release, com as notas da versão, as instruções de instalação e o link para baixar.
+
+| Versão | Release | Tamanho |
+|---|---|---|
+| PlayStation 2 | [v0.0.1 (Playstation 2 Edition)](https://github.com/tucokk/guitar-hero-brazucas-iv/releases/tag/v0.0.1-ps2) | 2,1 GB |
+| PC · Clone Hero | [v0.0.1 (Clone Hero Package)](https://github.com/tucokk/guitar-hero-brazucas-iv/releases/tag/v0.0.1-clone-hero) | 436 MB |
+
+> [!NOTE]
+> Os arquivos do jogo ficam hospedados no Google Drive; as releases apontam para eles. Para acompanhar novas versões, clique em **Watch → Custom → Releases** no topo do repositório.
+
+Quer vender o jogo em mídia física? As artes e as instruções de impressão estão [nesta pasta do Drive](https://drive.google.com/drive/folders/1oSNQOXAxGvsDbza-T4WIjHZ-2qbwd7pk?usp=sharing).
 
 ## Como jogar
 
 **PlayStation 2**
 
-1. Baixe e extraia o `GH3_GHB4-v1.zip`.
+1. Baixe e extraia o `GHB4 - PS2 Edition - v0.0.1.zip`.
 2. Rode a imagem em um console desbloqueado ou no emulador [PCSX2](https://pcsx2.net/).
 
 **PC (Clone Hero)**
 
 1. Instale o [Clone Hero](https://clonehero.net/).
-2. Extraia o `CH_GHB4 -v1.zip` dentro da pasta `Songs` do Clone Hero.
+2. Extraia o `GHB4 - Clone Hero Package - v0.0.1.zip` dentro da pasta `Songs` do Clone Hero.
 3. No jogo, atualize a lista de músicas em *Settings → General → Scan Songs*.
 
 > [!NOTE]
