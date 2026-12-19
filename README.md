@@ -23,6 +23,11 @@
 
 ![Capa do Guitar Hero Brazucas IV, frente e verso](assets/img/cover-full.jpg)
 
+> [!IMPORTANT]
+> **Projeto arquivado.** O Guitar Hero Brazucas IV começou no início da minha adolescência e foi finalizado durante a pandemia. O projeto não recebe mais manutenção e não há planos de continuar o desenvolvimento. Este repositório passou por uma repaginada para deixar o site, a documentação e os downloads organizados, mas o jogo permanece como foi lançado em 2021.
+>
+> Um aviso sincero: a setlist reflete o gosto musical de um adolescente da época, então algumas escolhas podem ser, digamos, bastante questionáveis.
+
 ## Sumário
 
 - [Sobre o projeto](#sobre-o-projeto)
